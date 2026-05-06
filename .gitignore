@@ -68,5 +68,8 @@ vcpkg_installed/
 Testing/
 .cache/
 
+.vscode
+.pio
+
 #secrets
 secrets.ini
